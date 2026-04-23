@@ -1,0 +1,291 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "machines": "Machines",
+    "services": "Services",
+    "contact": "Contact"
+  },
+
+  "footer": {
+    "description": "Industrial equipment supplier specializing in heavy machinery, import/export solutions and professional construction equipment.",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "rights": "All rights reserved"
+  },
+
+  "hero": {
+    "viewStock": "View Our Stock",
+    "quote": "Request a Quote",
+    "slide1": {
+      "title": "Industrial Power You Can Trust",
+      "desc": "Heavy equipment built for performance, durability, and large-scale projects."
+    },
+    "slide2": {
+      "title": "Machines That Build the Future",
+      "desc": "Excavators, loaders, forklifts and industrial solutions ready for your next mission."
+    },
+    "slide3": {
+      "title": "Reliable Equipment. Real Results.",
+      "desc": "We supply professional machines engineered for demanding environments."
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "followers": "Followers",
+    "experience": "Years of Experience",
+    "more": "See more",
+    "less": "See less",
+    "k": "K+",
+    "p1": "TRAGANA UNITED is a company specialized in trading, importing and exporting industrial machines and equipment. We provide reliable and high-performance solutions for construction, transport and heavy industry sectors.",
+
+    "p2": "Our expertise covers a wide range of professional equipment: excavators, loaders, forklifts, earthmoving machines, transport tanks and construction equipment. We select robust equipment that meets international standards of quality and safety.",
+
+    "p3": "Our mission is to support our partners with tailored solutions, transparent service and long-term commitment. At TRAGANA UNITED, we build trusted relationships and contribute to the industrial development of our clients.",
+
+    "ceoName": "Mohamed Almokdad",
+    "ceoTitle": "CEO – TRAGANA UNITED"
+  },
+  "products": {
+    "title": "Our Machines",
+    "showAll": "Show all",
+    "more": "More details",
+    "quote": "Request quote",
+
+    "wheel": "Wheel loaders",
+    "crawler": "Crawler excavators",
+    "backhoe": "Backhoes",
+    "grader": "Graders",
+    "excavator": "Excavators",
+    "compact": "Compact loaders",
+    "customize": "Customize",
+    "customizeTitle": "Customize Your Machine",
+    "usage": {
+      "construction": "Construction",
+      "transport": "Transport",
+      "loading": "Loading"
+    }
+  },
+  "custom": {
+    "title": "Customize Your Machine",
+    "model": "Model",
+    "weight": "Weight",
+    "capacity": "Load capacity",
+    "email": "Email",
+    "notes": "Extra details...",
+    "upload": "Upload images",
+    "send": "Send Request",
+    "sending": "Sending...",
+    "cancel": "Cancel"
+  },
+  "services": {
+    "title": "Our Services",
+    "desc": "We offer comprehensive solutions in industrial machinery and heavy equipment trade. Import, distribution and technical consulting for professionals worldwide.",
+
+    "details": "Details",
+    "hide": "Hide",
+    "more": "We provide personalized support, tailored solutions and professional follow-up to guarantee performance and durability.",
+
+    "items": {
+      "import": {
+        "title": "Industrial Import & Export",
+        "desc": "International trade of heavy machinery and industrial equipment meeting global standards."
+      },
+      "machines": {
+        "title": "Construction Machine Sales",
+        "desc": "Supply of excavators, loaders, forklifts and robust construction equipment."
+      },
+      "solutions": {
+        "title": "Professional Equipment Solutions",
+        "desc": "Distribution of equipment adapted to infrastructure and industrial projects."
+      },
+      "support": {
+        "title": "Technical Support & Consulting",
+        "desc": "Expert guidance to choose the right machines for every operational need."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Client Feedback",
+    "items": {
+      "lucas": {
+        "name": "Lucas R.",
+        "role": "Transport Fleet Manager",
+        "text": "Professional service from import to delivery. Equipment quality exceeded expectations and technical advice saved weeks of planning."
+      },
+      "maria": {
+        "name": "Maria S.",
+        "role": "Industrial Contractor",
+        "text": "We trust TRAGANA UNITED for every major project. Durable machines, fast support, and zero surprises."
+      },
+      "ahmed": {
+        "name": "Ahmed K.",
+        "role": "Construction Company Owner",
+        "text": "Machines delivered exactly as promised. Powerful, reliable, and ready for heavy work."
+      }
+    }
+  },
+  "partners": {
+    "title": "Our Trusted Partners"
+  },
+  "contact": {
+    "title": "Contact TRAGANA UNITED",
+    "description": "Need industrial machines, heavy equipment, or technical consultation? Our team is ready to assist you worldwide. Send us your request and receive a fast professional response.",
+    "direct": "Direct Contact",
+    "email": "mokdad.qa@gmail.com",
+    "formTitle": "Request a Quote",
+    "name": "Full name",
+    "emailPlaceholder": "Email address",
+    "message": "Tell us what machines or services you need...",
+    "send": "Send Request",
+    "locations": {
+      "london": "London",
+      "hull": "Hull",
+      "doha": "Doha",
+      "rotterdam": "Rotterdam",
+      "houston": "Houston",
+      "damascus": "Damascus"
+    }
+  },
+  "details": {
+    "overview": "Overview",
+    "technical": "Technical Details",
+    "reviewsTab": "Reviews",
+    "reviews": "reviews",
+    "available": "Available — Ready for export",
+    "delivery": "Worldwide delivery",
+    "inspection": "Industrial inspection certified",
+    "support": "24/7 support",
+    "machineOverview": "Machine Overview",
+    "overviewText": "Engineered for high-performance industrial operations.",
+    "heavy": "Heavy-duty performance",
+    "safety": "Industrial safety certified",
+    "fuel": "Optimized fuel efficiency",
+    "export": "Export ready worldwide",
+    "package": "Package Includes",
+    "inspect": "Full mechanical inspection",
+    "docs": "Export documentation",
+    "warranty": "Warranty certificate",
+    "manual": "Operator manual",
+    "support2": "Technical support",
+    "specs": "Machine Specifications",
+    "operational": "Operational Details",
+    "brand": "Brand",
+    "type": "Type",
+    "condition": "Condition",
+    "power": "Power",
+    "usage": "Usage",
+    "weight": "Weight",
+    "color": "Color",
+    "exportStatus": "Export Status",
+    "ready": "Ready",
+    "customerReviews": "Customer Reviews",
+    "review1": "Outstanding performance and reliability.",
+    "review2": "Excellent condition and documentation.",
+    "review1Text": "Machine arrived in perfect condition. Strong engine, smooth operation, and documentation was flawless. Highly recommended.",
+    "review2Text": "Machine arrived exactly as described. Inspection papers were complete and delivery team handled everything professionally.",
+
+    "helpful": "Helpful",
+    "reply": "Reply",
+    "reviewsCount": "127 customer reviews",
+    "date1": "March 28, 2024",
+    "date2": "March 15, 2024",
+    "user1": "Sarah Martinez",
+    "user2": "David Chen",
+    "descriptions": {
+      "machine1": "Compact loader ideal for urban construction.",
+      "machine2": "Multi-purpose backhoe loader.",
+      "machine3": "Crawler excavator built for industrial earthmoving.",
+      "machine4": "Backhoe designed for multi-site operations.",
+      "machine5": "Heavy excavator for extreme construction.",
+      "machine6": "Wheel loader optimized for heavy loading."
+    },
+    "colors": {
+      "yellow": "Yellow"
+    },
+    "names": {
+      "machine1": "Compact Loader",
+      "machine2": "Industrial Backhoe",
+      "machine3": "Komatsu WA470",
+      "machine4": "Industrial Backhoe",
+      "machine5": "Heavy Excavator",
+      "machine6": "Wheel Loader"
+    },
+
+    "brands": {
+      "caterpillar": "Caterpillar",
+      "volvo": "Volvo",
+      "komatsu": "Komatsu"
+    },
+
+    "types": {
+      "compactLoader": "Compact Loader",
+      "backhoe": "Backhoe",
+      "crawler": "Crawler Excavator",
+      "excavator": "Excavator",
+      "wheel": "Wheel Loader"
+    },
+
+    "conditions": {
+      "used": "Used",
+      "new": "New"
+    },
+
+    "units": {
+      "hours": "h",
+      "tons": "Tons",
+      "hp": "HP"
+    }
+  },
+  "offices": {
+    "title": "Office Locations",
+
+    "london": {
+      "title": "London Office",
+      "address": "L30, 22 Leadenhall Street\nPostcode: EC3V 4AB\nLondon\nUnited Kingdom"
+    },
+
+    "hull": {
+      "title": "Hull Office",
+      "address": "Spring Bank Street\nPostcode: HU3 1AF\nKingston Upon Hull\nUnited Kingdom"
+    },
+
+    "doha": {
+      "title": "Doha Office",
+      "address": "L22, Tornado Tower - West Bay\nDoha\nQatar"
+    },
+
+    "rotterdam": {
+      "title": "Rotterdam Office",
+      "address": "Posthoornstraat 17\n3011WD\nRotterdam\nNetherlands"
+    },
+
+    "usa": {
+      "title": "USA Office",
+      "address": "39th Floor, TC Energy Center\n700 Louisiana Street\nHouston, TX 77002\nUSA"
+    },
+
+    "syria": {
+      "title": "Syria Office",
+      "address": "Damascus\nSyria"
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "desc": "The leadership driving TRAGANA UNITED excellence.",
+    "members": {
+      "fadhel": {
+        "name": "Fadell AL MOKDAD",
+        "role": "Technical Director"
+      },
+      "ceo": {
+        "name": "Mohamed Almokdad",
+        "role": "CEO – TRAGANA UNITED"
+      },
+      "hassan": {
+        "name": "Hasaan AL MOKDAD",
+        "role": "Regional Manager"
+      }
+    }
+  }
+}
